@@ -1,5 +1,5 @@
 {
-  "run_at_sgt": "2026-12-05T06:17:00+08:00",
+  "run_at_sgt": "2026-12-05T07:17:00+08:00",
   "mode": "focus",
   "pairs_checked": 2,
   "pairs_ok": 1,
@@ -8,6 +8,6 @@
   "ok": true,
   "dates_no_direct_flight": [],
   "dates_not_read_this_run": [
-    "2027-05-26"
+    "2027-06-01"
   ]
 }
