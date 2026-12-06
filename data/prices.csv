@@ -1480,3 +1480,5 @@ checked_at_utc,checked_at_sgt,check_dow,check_hour_sgt,mode,depart,return,days_t
 2026-12-06T21:17:01+00:00,2026-12-07T05:17:01+08:00,Mon,5,focus,2027-06-01,2027-06-08,176,1,Scoot,"12:35 AM on Tue, Jun 1","7:25 AM on Tue, Jun 1",5 hr 50 min,0,$5003,USD,6485.89,926.56,high
 2026-12-06T22:17:01+00:00,2026-12-07T06:17:01+08:00,Mon,6,focus,2027-05-26,2027-06-02,170,1,Scoot,"12:35 AM on Wed, May 26","7:25 AM on Wed, May 26",5 hr 50 min,0,$4019,USD,5210.23,744.32,typical
 2026-12-06T22:17:01+00:00,2026-12-07T06:17:01+08:00,Mon,6,focus,2027-06-01,2027-06-08,176,1,Scoot,"12:35 AM on Tue, Jun 1","7:25 AM on Tue, Jun 1",5 hr 50 min,0,$5003,USD,6485.89,926.56,high
+2026-12-06T23:17:00+00:00,2026-12-07T07:17:00+08:00,Mon,7,focus,2027-06-01,2027-06-08,176,1,Scoot,"12:35 AM on Tue, Jun 1","7:25 AM on Tue, Jun 1",5 hr 50 min,0,$4998,USD,6479.41,925.63,high
+2026-12-06T23:17:00+00:00,2026-12-07T07:17:00+08:00,Mon,7,focus,2027-05-26,2027-06-02,170,1,Scoot,"12:35 AM on Wed, May 26","7:25 AM on Wed, May 26",5 hr 50 min,0,$4015,USD,5205.05,743.58,typical
