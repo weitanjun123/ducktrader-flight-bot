@@ -1,13 +1,26 @@
 {
-  "run_at_sgt": "2026-12-07T09:17:00+08:00",
-  "mode": "focus",
-  "pairs_checked": 2,
-  "pairs_ok": 1,
-  "rows_saved": 1,
-  "errors": [],
+  "run_at_sgt": "2026-12-07T10:17:00+08:00",
+  "mode": "full",
+  "pairs_checked": 22,
+  "pairs_ok": 11,
+  "rows_saved": 11,
+  "errors": [
+    "2027-06-05: AssertionError: 429 Result: \nIn order to continue, please enable javascript on your web browser.\n**About this page**\n\nOur systems have detected unusual traffic from your computer network. This page checks to see if\ni",
+    "2027-06-01: AssertionError: 429 Result: \nIn order to continue, please enable javascript on your web browser.\n**About this page**\n\nOur systems have detected unusual traffic from your computer network. This page checks to see if\ni",
+    "2027-06-06: AssertionError: 429 Result: \nIn order to continue, please enable javascript on your web browser.\n**About this page**\n\nOur systems have detected unusual traffic from your computer network. This page checks to see if\ni"
+  ],
   "ok": true,
-  "dates_no_direct_flight": [],
+  "dates_no_direct_flight": [
+    "2027-05-27",
+    "2027-05-29",
+    "2027-06-03",
+    "2027-06-05",
+    "2027-06-10",
+    "2027-06-12"
+  ],
   "dates_not_read_this_run": [
-    "2027-05-26"
+    "2027-05-25",
+    "2027-05-31",
+    "2027-06-09"
   ]
 }
