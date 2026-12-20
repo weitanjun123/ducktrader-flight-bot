@@ -35,10 +35,10 @@ def footer(fig, n_days):
 
 
 def chart_cheapest_week(df, path):
-    # Latest price per departure date seen in the last 24h (Google doesn't show every date every run)
+    # Latest price per departure date seen in the last 72h (Google doesn't show every date every run)
     r1 = df[df["rank"] == 1].copy()
     r1["ts"] = pd.to_datetime(r1["checked_at_utc"])
-    r1 = r1[r1["ts"] >= r1["ts"].max() - pd.Timedelta(hours=24)]
+    r1 = r1[r1["ts"] >= r1["ts"].max() - pd.Timedelta(hours=72)]
     snap = r1.sort_values("ts").groupby("depart").tail(1).sort_values("depart")
     low = df[df["rank"] == 1].groupby("depart")["price_per_person_sgd"].min()
     fig, ax = plt.subplots(figsize=(10, 5.2), dpi=110)
@@ -99,7 +99,15 @@ def chart_heatmap(df, path):
 
 def chart_trend(df, cfg, path):
     r1 = df[df["rank"] == 1]
-    daily_min = r1.groupby("day")["price_per_person_sgd"].min()
+    # Google doesn't show every date on every check, so for each day use the latest
+    # price per departure date seen that day or the day before, then take the cheapest.
+    r1 = r1.sort_values("checked_at_utc")
+    days = sorted(r1["day"].unique())
+    vals = {}
+    for i, d in enumerate(days):
+        window = r1[r1["day"].isin(days[max(0, i - 1): i + 1])]
+        vals[d] = window.groupby("depart")["price_per_person_sgd"].last().min()
+    daily_min = pd.Series(vals)
     fig, ax = plt.subplots(figsize=(10, 4.6), dpi=110)
     style(ax, fig)
     ax.plot(pd.to_datetime(daily_min.index), daily_min.values, color=GOLD, lw=2, marker="o", ms=3,
