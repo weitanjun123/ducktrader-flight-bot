@@ -9,7 +9,7 @@ Watches Google Flights prices for **Singapore ⇄ Jeju** (7-night round trips le
 | Every 6 hours | Checks **all 22 departure dates** → finds the cheapest week |
 | Every hour | Checks your planned dates (**1–8 Jun**) + the current cheapest week → builds the "best time to buy" study |
 | Any check | 🚨 DM only on a real low: **cheapest price of any week so far**, **lowest yet for your planned 1–8 Jun dates**, **15%+ below that week's 30-day average**, or under your **target price**. Lows need 3+ days of history first. |
-| Sunday 18:37 SGT | 📊 Weekly report: cheapest week, best day/hour to buy heatmap, price trend |
+| Sunday 18:37 SGT | 📊 Weekly picture report (heatmap style, `bot/picture_report.py`): fare heatmap + best time to buy, cheapest dates, key takeaways — also saved in `reports/<date>/` |
 
 Every check is saved in `data/prices.csv` (time checked, days before departure, airline, price in S$).
 `data/last_run.json` shows whether the latest run worked.

@@ -1,4 +1,4 @@
-"""Weekly report: cheapest week to fly, best day/hour to buy, price trend."""
+"""Weekly report: text summary + Tan's heatmap picture set (bot/picture_report.py)."""
 import argparse
 import os
 import sys
@@ -178,9 +178,12 @@ def main():
     print(text)
     if not args.no_telegram:
         send_message(text)
-        send_photo(p1, "🏆 Cheapest week to fly")
-        send_photo(p2, "🕒 Best time to buy (green = cheaper)")
-        send_photo(p3, "📈 Price trend")
+        # Tan's chosen picture style: heatmap set (reports/kit templates)
+        import picture_report
+        out = os.path.join(picture_report.ROOT, "reports", datetime.now(SGT).date().isoformat())
+        pics, _ = picture_report.build(out)
+        for path, cap in zip(pics, ["🗓 Fare heatmap + best time to buy", "🏆 Cheapest dates", "💡 Key takeaways"]):
+            send_photo(path, cap)
     return 0
 
 

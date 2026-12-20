@@ -292,7 +292,7 @@ def main():
                 f"{cfg['adults']} adults + {cfg['children']} kids · {cfg['nights']} nights · economy\n\n"
                 f"<b>Cheapest weeks right now</b>\n" + "\n".join(lines) +
                 "\n\nI'll DM you when a price drops to a new low or is unusually cheap. "
-                "Weekly report every Sunday evening.")
+                "Weekly heatmap report every Sunday evening.")
         else:
             alerts = check_alerts(cfg, state, history, best_now, now_utc)
             if alerts:
